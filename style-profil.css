@@ -1,0 +1,417 @@
+body {
+  background-color: #FFFBF0;  /* Diubah jadi krem muda */
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #2D5016;  /* Hijau tua */
+  padding: 10px 20px; 
+  display: flex;          
+  align-items: center;  
+  z-index: 1000;  
+}
+.logo img {
+  width: 80px;   
+  height: auto;
+  margin-right: 10px 10px; 
+  border-radius: 50%;
+}
+.title {
+  display: flex;
+  flex-direction: column; 
+}
+h3 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-bottom: 0; 
+}
+h4 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-top: 0; 
+}
+h2 {
+  font-weight: bold;
+  margin-left: 80px;
+  color: #2D5016 ;  /* Hijau tua */
+}
+  .nav-wrapper {
+    margin-left: 345px;
+  }
+  .nav {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;         
+  transition: all 0.3s ease;  
+}
+/* Garis bawah animasi */
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  position: relative;         
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Garis bawah permanen untuk halaman yang sedang aktif */
+.nav li a.active {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+
+/* Hover effect hanya untuk link yang tidak aktif */
+.nav li a:not(.active):hover {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+html {
+  scroll-behavior: smooth;
+}
+/* Container untuk gambar header */
+.header-image {
+  width: 100%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.header-image img {
+  width: 100%;
+  height: 400px; /* Sesuaikan tinggi sesuai kebutuhan */
+  object-fit: cover;
+  display: block;
+}
+.subJudul h2 {
+  margin-top: 3.5cm;
+  font-weight: bold;
+  margin-left: 1.7cm;
+  color: #2D5016 ;  /* Hijau tua */
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+.subJudul h3 {
+  font-weight: bold;
+  margin-left: 1.7cm;
+  color: #2D5016 ;  /* Hijau tua */
+  margin-top: 5px; 
+}
+.kotakVisi{ 
+  background: #4A7B3A;
+  width: 60%;
+  height: auto;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 30px;
+  margin-left: 20%;
+  margin-right: 20%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.kotakVisi p{
+  font-size: 20px;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: justify;
+  text-align: center;
+  text-transform: uppercase;
+}
+.kotakVisi h3 {
+  font-weight: bold;
+  text-align: center;
+  color: #ffffff;
+  font-size: 36px;
+  margin-top: 5px;
+}
+.kotakVisi ol {
+  font-size: 20px;
+  color: #fff;
+  text-align: justify;
+}
+/* Galeri Bagan Desa 2 Kolom */
+.section-bagan {
+  padding: 50px 80px;
+  background-color: #FFFBF0;
+}
+
+.section-bagan h2 {
+  color: #2D5016;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.grid-bagan {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  justify-items: center;
+}
+
+.item-bagan {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  padding-bottom: 18px;
+}
+
+.gambar-bagan {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #eaf1fa;
+  padding: 18px 0;
+}
+
+.caption-bagan {
+  color: #4A7B3A;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+/* Section Sejarah Desa Nura */
+.section-sejarah {
+  padding: 50px 70px;
+  background: #FFFBF0;
+}
+
+.sejarah-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.sejarah-teks {
+  flex: 1;
+  font-size: 20px;
+  color: #2D5016;
+  font-weight: bold;
+  text-align: justify;
+}
+
+.sejarah-teks h3 {
+  font-size: 2rem;
+  color: #2D5016;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+.sejarah-gambar {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sejarah-gambar img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  object-fit: cover;
+}
+/* Info Singkat Desa: Batas, Luas, Penduduk */
+.info-singkat-desa {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin: 40px 0 20px 0;
+  padding: 0 60px;
+}
+.info-kolom {
+  background: #f8fafc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 28px 32px;
+  min-width: 260px;
+  flex: 1;
+}
+.info-kolom h4 {
+  color: #2C3E50;
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+.info-kolom ul {
+  list-style: disc inside;
+  color: #2C3E50;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+}
+.info-kolom li {
+  margin-bottom: 7px;
+}
+/* Container di dalam info-kolom */
+.container-info {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  padding: 18px 20px;
+}
+/* Footer Modern */
+.footer {
+  background: linear-gradient(135deg, #2D5016 0%, #4A7B3A 100%);  /* Gradient hijau */
+  color: #ffffff;
+  padding: 60px 80px 30px;
+  margin-top: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #8B4513, #D4A017, #8B4513);  /* Gradient coklat-emas */
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Logo dan Deskripsi */
+.footer-brand {
+  margin-bottom: 25px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+
+.footer-logo-text h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin: 0 0 5px 0;
+  font-weight: bold;
+}
+
+.footer-logo-text p {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  margin: 0;
+  opacity: 0.8;
+}
+
+.footer-description {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  line-height: 1.6;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Section Footer */
+.footer-section h4 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #D4A017;  /* Emas */
+  border-radius: 2px;
+}
+
+/* Kontak Info */
+.contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-info li i {
+  color: #D4A017;  /* Emas untuk icon */
+  font-size: 16px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Quick Links */
+.quick-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quick-links li {
+  margin-bottom: 12px;
+}
+
+.quick-links a {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quick-links a::before {
+  content: '▸';
+  font-size: 12px;
+  color: #D4A017;  /* Emas */
+}
+
+/* Copyright */
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  opacity: 0.8;
+}

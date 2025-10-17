@@ -1,0 +1,169 @@
+body {
+  background-color: #FFFBF0;  /* Diubah jadi krem muda */
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #2D5016;  /* Hijau tua */
+  padding: 10px 20px; 
+  display: flex;          
+  align-items: center;  
+  z-index: 1000;  
+}
+.logo img {
+  width: 80px;   
+  height: auto;
+  margin-right: 10px 10px; 
+  border-radius: 50%;
+}
+.title {
+  display: flex;
+  flex-direction: column; 
+}
+h3 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-bottom: 0; 
+}
+h4 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-top: 0; 
+}
+h2 {
+  font-weight: bold;
+  margin-left: 80px;
+  color: #2D5016 ;  /* Hijau tua */
+}
+  .nav-wrapper {
+    margin-left: 345px;
+  }
+  .nav {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;         
+  transition: all 0.3s ease;  
+}
+/* Garis bawah animasi */
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  position: relative;         
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Garis bawah permanen untuk halaman yang sedang aktif */
+.nav li a.active {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+
+/* Hover effect hanya untuk link yang tidak aktif */
+.nav li a:not(.active):hover {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+html {
+  scroll-behavior: smooth;
+}
+/* Container utama form pengaduan */
+.form-pengaduan-section {
+  background: #f8fafc;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.07);
+  max-width: 600px;
+  margin: 48px auto 60px auto;
+  padding: 38px 32px 28px 32px;
+  border: 1.5px solid #e3e7ed;
+}
+
+.form-pengaduan-section h2 {
+  color: #2C3E50;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.form-desc {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.form-pengaduan {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #2C3E50;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1.5px solid #cfd8dc;
+  border-radius: 7px;
+  font-size: 1rem;
+  background: #fff;
+  transition: border 0.2s;
+  color: #2C3E50;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #D4A017;
+  outline: none;
+}
+
+.btn-kirim {
+  background: #D4A017;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 0;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+}
+
+.btn-kirim:hover {
+  background: #2D5016;
+}

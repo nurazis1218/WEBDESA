@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis | Website Resmi Desa Nura</title>
+    <link rel="stylesheet" href="style-infografis.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <img src="Logo Desa Nura.png" alt="Logo" class="logo"/>
+        </div>
+        <div class="title">
+            <h3>PEMERINTAH DESA NURA</h3>
+            <h4>Bersatu, Berkarya, Berdaya</h4>
+        </div>
+        <nav class="nav-wrapper">
+            <ul class="nav">
+                <li><a href="desaNura.php">Beranda</a></li>
+                <li><a href="profilDesa.html">Profil Desa</a></li>
+                <li><a href="infografisDesa.html" class="active">Infografis</a></li>
+                <li><a href="belanjaDesa.html">Belanja</a></li>
+                <li><a href="beritaDesa.html">Berita</a></li>
+                <li><a href="formPengaduan.html">Pengaduan</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="infografis-container">
+        <h1 class="section-title">Infografis Desa Nura</h1>
+        
+        <!-- APBDES SECTION -->
+        <div class="apbdes-modern">
+            <div class="apbdes-header">
+                <h2>APB Desa Nura Tahun 2025</h2>
+                <p>Desa Nura, Kecamatan Lembah Indah, Kabupaten Mandala Jaya, Provinsi Sulawesi Raya</p>
+            </div>
+            <div class="apbdes-cards">
+                <div class="apbdes-card pendapatan">
+                    <div class="apbdes-card-header">
+                        <span class="apbdes-icon">⬆️</span>
+                        <span>Pendapatan</span>
+                    </div>
+                    <div class="apbdes-nominal">Rp1.633.576.496,00</div>
+                </div>
+                <div class="apbdes-card belanja">
+                    <div class="apbdes-card-header">
+                        <span class="apbdes-icon">⬇️</span>
+                        <span>Belanja</span>
+                    </div>
+                    <div class="apbdes-nominal">Rp1.633.717.570,52</div>
+                </div>
+            </div>
+            <div class="apbdes-summary">
+                <div class="apbdes-summary-label">Surplus/Defisit</div>
+                <div class="apbdes-summary-value minus">-Rp141.074,52</div>
+            </div>
+        </div>
+        
+        <!-- STATISTIK WARGA SECTION -->
+        <h2 class="section-title">Statistik Kependudukan</h2>
+        
+        <div class="statistik-container">
+            <div class="statistik-card">
+                <div class="statistik-header">
+                    <div class="statistik-icon icon-penduduk">👥</div>
+                    <div class="statistik-title">Total Penduduk</div>
+                </div>
+                <div class="statistik-value">2.547</div>
+                <div class="statistik-detail">
+                    <div>Laki-laki: 1.280</div>
+                    <div>Perempuan: 1.267</div>
+                </div>
+            </div>
+            
+            <div class="statistik-card">
+                <div class="statistik-header">
+                    <div class="statistik-icon icon-keluarga">🏠</div>
+                    <div class="statistik-title">Total Keluarga</div>
+                </div>
+                <div class="statistik-value">685</div>
+                <div class="statistik-detail">Rata-rata 3.7 orang per keluarga</div>
+            </div>
+            
+            <div class="statistik-card">
+                <div class="statistik-header">
+                    <div class="statistik-icon icon-pendidikan">🎓</div>
+                    <div class="statistik-title">Tingkat Pendidikan</div>
+                </div>
+                <div class="statistik-value">
+                    <div>SD: 42%</div>
+                    <div>SMP: 28%</div>
+                    <div>SMA: 20%</div>
+                    <div>Perguruan Tinggi: 10%</div>
+                </div>
+            </div>
+            
+            <div class="statistik-card">
+                <div class="statistik-header">
+                    <div class="statistik-icon icon-pekerjaan">💼</div>
+                    <div class="statistik-title">Jenis Pekerjaan</div>
+                </div>
+                <div class="statistik-value">
+                    <div>Petani: 45%</div>
+                    <div>Wiraswasta: 25%</div>
+                    <div>PNS: 10%</div>
+                    <div>Lainnya: 20%</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- GRAFIK SECTION -->
+        <h2 class="section-title">Distribusi Usia Penduduk</h2>
+        
+        <div class="grafik-container">
+            <div class="grafik-title">Piramida Penduduk Desa Nura</div>
+            <div class="grafik">
+                <div class="grafik-item">
+                    <div class="grafik-bar" style="height: 160px; background: #4CAF50;"></div>
+                    <div class="grafik-label">0-14 Tahun</div>
+                    <div class="grafik-value">28%</div>
+                </div>
+                <div class="grafik-item">
+                    <div class="grafik-bar" style="height: 200px; background: #2196F3;"></div>
+                    <div class="grafik-label">15-64 Tahun</div>
+                    <div class="grafik-value">64%</div>
+                </div>
+                <div class="grafik-item">
+                    <div class="grafik-bar" style="height: 80px; background: #FF9800;"></div>
+                    <div class="grafik-label">65+ Tahun</div>
+                    <div class="grafik-value">8%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Animasi untuk grafik
+        document.addEventListener('DOMContentLoaded', function() {
+            const bars = document.querySelectorAll('.grafik-bar');
+            bars.forEach(bar => {
+                const height = bar.style.height;
+                bar.style.height = '0';
+                setTimeout(() => {
+                    bar.style.height = height;
+                }, 300);
+            });
+            
+            // Animasi untuk statistik card
+            const statCards = document.querySelectorAll('.statistik-card');
+            statCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
