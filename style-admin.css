@@ -1,0 +1,162 @@
+body {
+  background-color: #FFFBF0;  /* Diubah jadi krem muda */
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #2D5016;  /* Hijau tua */
+  padding: 10px 20px; 
+  display: flex;          
+  align-items: center;  
+  z-index: 1000;  
+}
+.logo img {
+  width: 80px;   
+  height: auto;
+  margin-right: 10px 10px; 
+  border-radius: 50%;
+}
+.title {
+  display: flex;
+  flex-direction: column; 
+}
+h3 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-bottom: 0; 
+}
+h4 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-top: 0; 
+}
+h2 {
+  font-weight: bold;
+  margin-left: 28px;
+  color: #2D5016 ;  /* Hijau tua */
+}
+  .nav-wrapper {
+    margin-left: 345px;
+  }
+  .nav {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;         
+  transition: all 0.3s ease;  
+}
+/* Garis bawah animasi */
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  position: relative;         
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Garis bawah permanen untuk halaman yang sedang aktif */
+.nav li a.active {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+
+/* Hover effect hanya untuk link yang tidak aktif */
+.nav li a:not(.active):hover {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+html {
+  scroll-behavior: smooth;
+}
+        
+        /* Container Login */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - 100px);
+            background-color: #f5f7fa;
+            padding: 20px;
+        }
+        .login-box {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        .login-box h2 {
+            color: #2C3E50;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2C3E50;
+            font-weight: bold;
+        }
+        .input-group {
+            position: relative;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        .input-group input:focus {
+            border-color: #2D5016;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(74, 101, 131, 0.2);
+        }
+        .login-btn {
+            background-color: #D4A017;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        .login-btn:hover {
+            background-color: #2D5016;
+        }
+        .login-footer {
+            margin-top: 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        .login-footer a {
+            color: #2D5016;
+            text-decoration: none;
+        }
+        .login-footer a:hover {
+            text-decoration: underline;
+        }

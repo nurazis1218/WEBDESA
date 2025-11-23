@@ -1,0 +1,670 @@
+body {
+  background-color: #FFFBF0;  /* Diubah jadi krem muda */
+  font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: #2D5016;  /* Hijau tua */
+  padding: 10px 20px; 
+  display: flex;          
+  align-items: center;  
+  z-index: 1000;  
+}
+.logo img {
+  width: 80px;   
+  height: auto;
+  margin-right: 10px 10px; 
+  border-radius: 50%;
+}
+.title {
+  display: flex;
+  flex-direction: column; 
+}
+h3 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-bottom: 0; 
+}
+h4 {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #ffffff ;
+  margin-top: 0; 
+}
+h2 {
+  font-weight: bold;
+  margin-left: 80px;
+  color: #2D5016 ;  /* Hijau tua */
+}
+  .nav-wrapper {
+    margin-left: 345px;
+  }
+  .nav {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;         
+  transition: all 0.3s ease;  
+}
+/* Garis bawah animasi */
+.nav li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+  position: relative;         
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Garis bawah permanen untuk halaman yang sedang aktif */
+.nav li a.active {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+
+/* Hover effect hanya untuk link yang tidak aktif */
+.nav li a:not(.active):hover {
+  border-bottom: 2px solid #D4A017;  /* Emas */
+}
+html {
+  scroll-behavior: smooth;
+}
+/* Container untuk gambar header */
+.header-image {
+  width: 100%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.header-image img {
+  width: 100%;
+  height: 400px; /* Sesuaikan tinggi sesuai kebutuhan */
+  object-fit: cover;
+  display: block;
+}
+
+/* Overlay teks di tengah gambar */
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(94, 103, 88, 0.6); /* Overlay hijau tua transparan */
+}
+
+.image-overlay h2 {
+  color: #ffffff;
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.image-overlay h3 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  max-width: 800px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+.subJudul h2 {
+  margin-top: 3.5cm;
+  font-weight: bold;
+  margin-left: 1.7cm;
+  color: #2D5016 ;  /* Hijau tua */
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+.subJudul h3 {
+  font-weight: bold;
+  margin-left: 1.7cm;
+  color: #2D5016 ;  /* Hijau tua */
+  margin-top: 5px; 
+}
+.kotak {
+  background: #4A7B3A;  /* Hijau medium */
+  width: 100%;
+  height: auto;
+  padding: 5px;
+  border-radius: 50px;
+  margin: 50px 50px 50px 50px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.sambutan-wrapper {
+  display: flex;          /* bikin foto + teks sejajar horizontal */
+  align-items: flex-start; /* teks sejajar ke atas */
+  gap: 30px;              /* jarak antara foto dan teks */
+  margin: 50px 80px;      /* kasih jarak dari tepi halaman */
+}
+.fotoKades {
+  width: 8cm;    
+  height: auto;
+  border-radius: 45%;
+  margin-top: 30px; /* hapus margin lama supaya tidak geser */
+}
+.sambutan {
+  flex: 1;                 /* biar teks sambutan isi sisa ruang */
+}
+.sambutan h2 {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+.sambutan h3{
+   font-weight: bold;
+  margin-left: 80px;
+  color: #ffffff ;
+  text-align: justify;
+}
+.bg-profil{
+  background-color: #F0F7E6;  /* Hijau sangat muda */
+}
+/* Container Statistik Sederhana */
+.statistik-sederhana {
+  background: #ffffff;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  border: 2px solid #4A7B3A;  /* Hijau medium */
+  border-radius: 10px;
+}
+
+.statistik-sederhana h3 {
+  color: #2D5016;  /* Hijau tua */
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+.statistik-sederhana img {
+  width: 100px;
+  height: auto;
+  margin-right: 10px;
+}
+
+/* Tabel Statistik */
+.tabel-statistik {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabel-statistik td {
+  padding: 20px 15px;
+  text-align: center;
+  border: 1px solid #F0F7E6;  /* Hijau sangat muda */
+  background: #f8f9fa;
+}
+
+/* Angka besar */
+.angka-besar {
+  font-size: 28px;
+  font-weight: bold;
+  color: #D4A017;  /* Emas untuk highlight angka */
+  display: block;
+}
+
+/* Label */
+.label-data {
+  font-size: 14px;
+  color: #4A7B3A;  /* Hijau medium */
+  display: block;
+  margin-top: 5px;
+}
+
+/* Container untuk gambar dan kotak APBDes */
+.apbdes-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 30px 80px;
+}
+
+/* Gambar APBDes */
+.image-apbdes {
+  width: 13cm;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* Container untuk kedua kotak (pendapatan dan belanja) */
+.kotak-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Kotak APBDes */
+.kotakapbdes {
+  background: #4A7B3A;  /* Hijau medium */
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Style untuk judul dan angka */
+.kotak-judul {
+  color: #ffffff;
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.kotak-angka {
+  color: #ffffff;
+  text-align: right;
+  font-size: 50px;
+  font-weight: bold;
+  margin: 0;
+}
+/* Section Berita Desa */
+.section-berita {
+  padding: 50px 80px;
+  background-color: #FFFBF0;  /* Krem muda */
+}
+
+/* Grid berita 3 kolom */
+.grid-berita {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Kartu berita sebagai link yang bisa diklik */
+.kartu-berita {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-decoration: none;
+  display: block;
+  color: inherit;
+  transition: transform 0.2s ease;
+  border-top: 4px solid #D4A017;  /* Garis atas emas */
+}
+
+.kartu-berita:active {
+  transform: scale(0.98);
+}
+
+/* Gambar berita */
+.gambar-berita {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Konten berita */
+.konten-berita {
+  padding: 20px;
+}
+
+.tanggal-berita {
+  color: #4A7B3A;  /* Hijau medium */
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tanggal-berita::before {
+  content: "📅";
+  font-size: 12px;
+}
+
+.judul-berita {
+  color: #2D5016;  /* Hijau tua */
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.deskripsi-berita {
+  color: #8B4513;  /* Coklat tanah */
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Link lihat semua berita (teks biasa) */
+.link-semua-berita {
+  display: block;
+  text-align: center;
+  margin-top: 40px;
+  color: #4A7B3A;  /* Hijau medium */
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-semua-berita:hover {
+  text-decoration: underline;
+  color: #2D5016;  /* Hijau tua */
+}
+/* Section Produk Desa */
+.section-produk {
+  padding: 50px 80px;
+  background-color: #F0F7E6;  /* Hijau sangat muda */
+}
+
+.section-produk h2 {
+  color: #2D5016;  /* Hijau tua */
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid produk 3 kolom */
+.grid-produk {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Kartu produk */
+.kartu-produk {
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-decoration: none;
+  display: block;
+  color: inherit;
+  transition: transform 0.2s ease;
+  border-top: 4px solid #8B4513;  /* Coklat tanah */
+}
+
+.kartu-produk:active {
+  transform: scale(0.98);
+}
+
+/* Gambar produk */
+.gambar-produk {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Konten produk */
+.konten-produk {
+  padding: 20px;
+}
+
+.nama-produk {
+  color: #2D5016;  /* Hijau tua */
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.deskripsi-produk {
+  color: #8B4513;  /* Coklat tanah */
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.harga-produk {
+  color: #D4A017;  /* Emas untuk harga */
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Link lihat semua produk (teks biasa) */
+.link-semua-produk {
+  display: block;
+  text-align: center;
+  margin-top: 40px;
+  color: #4A7B3A;  /* Hijau medium */
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-semua-produk:hover {
+  text-decoration: underline;
+  color: #2D5016;  /* Hijau tua */
+}
+
+/* Section Galeri Desa */
+.section-galeri {
+  padding: 50px 80px;
+  background-color: #FFFBF0;  /* Krem muda */
+}
+
+.section-galeri h2 {
+  color: #2D5016;  /* Hijau tua */
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid galeri 3 kolom */
+.grid-galeri {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Item galeri */
+.item-galeri {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  aspect-ratio: 4/3; /* Rasio gambar konsisten */
+  border: 2px solid #F0F7E6;  /* Border hijau muda */
+}
+
+.gambar-galeri {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Caption untuk gambar */
+.caption-galeri {
+  background: #F0F7E6;  /* Hijau sangat muda */
+  padding: 15px;
+  text-align: center;
+}
+
+.judul-galeri {
+  color: #2D5016;  /* Hijau tua */
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Link lihat semua galeri */
+.link-semua-galeri {
+  display: block;
+  text-align: center;
+  margin-top: 40px;
+  color: #4A7B3A;  /* Hijau medium */
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-semua-galeri:hover {
+  text-decoration: underline;
+  color: #2D5016;  /* Hijau tua */
+}
+
+/* Footer Modern */
+.footer {
+  background: linear-gradient(135deg, #2D5016 0%, #4A7B3A 100%);  /* Gradient hijau */
+  color: #ffffff;
+  padding: 60px 80px 30px;
+  margin-top: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #8B4513, #D4A017, #8B4513);  /* Gradient coklat-emas */
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Logo dan Deskripsi */
+.footer-brand {
+  margin-bottom: 25px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+
+.footer-logo-text h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin: 0 0 5px 0;
+  font-weight: bold;
+}
+
+.footer-logo-text p {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  margin: 0;
+  opacity: 0.8;
+}
+
+.footer-description {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  line-height: 1.6;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Section Footer */
+.footer-section h4 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #D4A017;  /* Emas */
+  border-radius: 2px;
+}
+
+/* Kontak Info */
+.contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-info li i {
+  color: #D4A017;  /* Emas untuk icon */
+  font-size: 16px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Quick Links */
+.quick-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quick-links li {
+  margin-bottom: 12px;
+}
+
+.quick-links a {
+  color: #F0F7E6;  /* Hijau sangat muda */
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quick-links a::before {
+  content: '▸';
+  font-size: 12px;
+  color: #D4A017;  /* Emas */
+}
+
+/* Copyright */
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #F0F7E6;  /* Hijau sangat muda */
+  font-size: 14px;
+  opacity: 0.8;
+}
